@@ -28,7 +28,8 @@ export default function EventosPage() {
   const miniaturas = eventos.slice(1);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-200 via-purple-100 to-purple-300 p-6">
+       <div className="min-h-screen bg-gray-50 pt-20 80px padding-top p-6"> 
+
       <h1 className="text-4xl font-bold text-purple-900 text-center mb-8 drop-shadow-md">
         Eventos
       </h1>
