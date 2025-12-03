@@ -1,6 +1,9 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import TopBar from "./componentes/TopBar";
+import TopBar from "./components/TopBar";
+import SidebarUsuario from "./components/SidebarUsuario";
+
+// IMPORTANTE
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,9 +26,15 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <TopBar/>
-        {children}
+        <TopBar />
+        <div className="flex">
+          <SidebarUsuario /> {/* Lateral fixa */}
+          <main className="ml-40 w-full">
+            {children} {/* Conteúdo da página */}
+          </main>
+        </div>
       </body>
     </html>
   );
 }
+
