@@ -3,7 +3,8 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 import { Calendar, MapPin, ExternalLink } from "lucide-react";
-import SidebarUsuario from "./components/SidebarUsuario";
+import SidebarUsuario from "../../../components/SidebarUsuario";
+
 
  // IMPORTANTE
 

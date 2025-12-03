@@ -4,7 +4,6 @@ import { useState } from "react";
 import axios from "axios";
 import { Mail, Lock, User, Calendar } from "lucide-react";
 import SidebarUsuario from "../components/SidebarUsuario";
-;
 
 
 export default function CadastroUsuarioPage() {
